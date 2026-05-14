@@ -1,0 +1,15 @@
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\bin\Debug\net10.0\UESAN.SHOPPING.CORE.deps.json
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\bin\Debug\net10.0\UESAN.SHOPPING.CORE.runtimeconfig.json
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\bin\Debug\net10.0\UESAN.SHOPPING.CORE.dll
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\bin\Debug\net10.0\UESAN.SHOPPING.CORE.pdb
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.csproj.AssemblyReference.cache
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.AssemblyInfoInputs.cache
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.AssemblyInfo.cs
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.csproj.CoreCompileInputs.cache
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.sourcelink.json
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.dll
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\refint\UESAN.SHOPPING.CORE.dll
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.pdb
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\UESAN.SHOPPING.CORE.genruntimeconfig.cache
+C:\Users\laboratorioesan\source\repos\ESAN.Shopping\UESAN.SHOPPING.CORE\obj\Debug\net10.0\ref\UESAN.SHOPPING.CORE.dll
